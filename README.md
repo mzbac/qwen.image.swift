@@ -231,3 +231,5 @@ Using the decomposed layers as references to place the subject into a Sydney CBD
 ## License
 
 The project is licensed under the terms of the [GNU GPL v3](LICENSE). Commercial usage is allowed as long as your downstream distribution also complies with GPLv3.
+
+Original, independently reusable code and documentation by Anchen Li are also available under [MITNC-1.0](LICENSE-MITNC). This alternative does not cover third-party material or impose any additional restrictions on the GPLv3 project. The combined project remains under GPLv3.
